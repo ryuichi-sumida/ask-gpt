@@ -1,6 +1,6 @@
 # Ask GPT
 
-One-file web page that asks an OpenAI model (GPT-6.2 Astra by default) and shows, per answer: total time, time to first token, input/cached/output/reasoning tokens, and cost in USD. Session and all-time cost totals are shown in the header.
+One-file web page that asks an OpenAI model (GPT-6.3 Astra by default) and shows, per answer: total time, time to first token, input/cached/output/reasoning tokens, and cost in USD. Session and all-time cost totals are shown in the header.
 
 - No backend. The browser calls `api.openai.com` directly.
 - Your API key is stored in `localStorage` of your browser only. Nothing secret is in this repo.
@@ -17,4 +17,4 @@ Then open `https://<user>.github.io/ask-gpt/`, click **API key**, paste your key
 
 ## Prices
 
-Hard-coded in `index.html` (`PRICES`) from developers.openai.com/api/docs/pricing, standard tier, checked 2026-11-07. Update there when OpenAI changes prices or ships a new model.
+Hard-coded in `index.html` (`PRICES`) from developers.openai.com/api/docs/pricing, standard tier, checked 2026-12-18. Update there when OpenAI changes prices or ships a new model.
